@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 [[[[[{"id":1,"title":"Mon titre","created_at":"bablaalb"},{"id":"1","title":"aaaaaa","date":"2025"},{"id":"3","title":"cccccc","date":"2026"}],{"id":"4","title":"CCCCC","date":"2026"}],{"id":"4","title":"CCCCC","date":"2026"}],{"id":"4","title":"CCCCC","date":"2026"}],{"id":"4","title":"CCCCC","date":"2026"},{"id":"4","title":"CCCCC","date":"2026"},{"id":"5","title":"CCCCC","date":"2026"}]
+=======
+[{"id":1,"title":"Mon titre","created_at":"bablaalb"},{"id":"1","title":"aaaaaa","date":"2025"},{"id":"2","title":"aaaaaa","date":"2025"}]
+>>>>>>> 4dfe6cd471c466381fd78f90eb438d304910449c
