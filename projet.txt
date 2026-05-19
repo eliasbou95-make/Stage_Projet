@@ -1,8 +1,0 @@
-
-<<<<<<< HEAD
-- [ ] todolist.json le vendredi 15 mai 2026 à 14:49
-=======
-test Tue May 12 2026 15:02:15 GMT+0200 (heure d’été d’Europe centrale)
-- [ ] aaaaaaa le mercredi 13 mai 2026 à 11:38
-
->>>>>>> 4dfe6cd471c466381fd78f90eb438d304910449c

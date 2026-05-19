@@ -1,0 +1,27 @@
+{
+  "name": "programming",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/eliasbou95-make/Stage_Projet#readme",
+  "bugs": {
+    "url": "https://github.com/eliasbou95-make/Stage_Projet/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eliasbou95-make/Stage_Projet.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npx tsc && node ./dist/main.js"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^8.4.3",
+    "@types/node": "^25.8.0",
+    "inquirer": "^13.4.3",
+    "typescript": "^6.0.3"
+  }
+}
